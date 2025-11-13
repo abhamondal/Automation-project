@@ -1,0 +1,13 @@
+{
+  "name": "Automation-project",
+  "version": "1.0.0",
+  "description": "A simple Mocha test example in GitHub Codespaces",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "mocha": "^10.0.0",
+    "chai": "^4.3.7"
+  }
+}
